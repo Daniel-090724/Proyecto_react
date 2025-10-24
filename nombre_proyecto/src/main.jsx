@@ -1,5 +1,10 @@
-import ReactDOM from 'react-dom/client'
-import App from './App.jsx' 
-import './index.css'   // <- Asegúrate de tener esta línea 
-import './index.css'   // (deja solo una si ya existía) 
-ReactDOM.createRoot(document.getElementById('root')).render(<App />) 
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter } from 'react-router-dom'
+import App from './App'
+import './index.css'
+
+createRoot(document.getElementById('root')).render(
+  <BrowserRouter basename="/Mini-Project1-React">
+    <App />
+  </BrowserRouter>
+)
